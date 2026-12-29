@@ -1,11 +1,10 @@
-# synthetic-and-gate-crc
 # Synthetic AND-gate genetic circuit for colorectal cancer stem cells
 
 Mathematical model of a CRISPR/Cas9-based synthetic genetic circuit that behaves as a logical **AND gate**
 on two promoters, **TCF/LEF (CD44)** and **PROM1 P1 (CD133)**, to selectively express the pro-apoptotic
 gene **hBAX** in CD44⁺/CD133⁺ colorectal cancer stem cells (CSCs).
 
-Course project 
+Course project – Synthetic Biology (Prof. Krzysztof Wabink), by Fatemeh Saebi.
 
 ## Circuit logic
 
