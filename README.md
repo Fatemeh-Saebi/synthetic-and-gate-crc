@@ -4,7 +4,7 @@ Mathematical model of a CRISPR/Cas9-based synthetic genetic circuit that behaves
 on two promoters, **TCF/LEF (CD44)** and **PROM1 P1 (CD133)**, to selectively express the pro-apoptotic
 gene **hBAX** in CD44⁺/CD133⁺ colorectal cancer stem cells (CSCs).
 
-Course project – Synthetic Biology (Prof. Krzysztof Wabink), by Fatemeh Saebi.
+Course project 
 
 ## Circuit logic
 
